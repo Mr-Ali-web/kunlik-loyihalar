@@ -7,3 +7,4 @@ Har kuni bitta kichik loyiha — **alohida repo** sifatida. Bu repo faqat ro'yxa
 | 2026-12-17 | [lotin-kirill](https://github.com/Mr-Ali-web/lotin-kirill) | O'zbek lotin ↔ kirill transliterator: CLI, kutubxona va brauzer sahifasi |
 | 2026-12-18 | [parol-yarat](https://github.com/Mr-Ali-web/parol-yarat) | Xavfsiz parol yaratuvchi: CLI, kutubxona va brauzer sahifasi |
 | 2026-12-19 | [son-yozuv](https://github.com/Mr-Ali-web/son-yozuv) | Sonlarni o'zbekcha so'zlarga o'girish va orqaga: CLI, kutubxona va brauzer sahifasi |
+| 2026-12-21 | [b64-kod](https://github.com/Mr-Ali-web/b64-kod) | Matnni Base64 ga kodlash va kodni ochish: CLI, kutubxona va brauzer sahifasi |
