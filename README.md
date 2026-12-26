@@ -9,3 +9,4 @@ Har kuni bitta kichik loyiha — **alohida repo** sifatida. Bu repo faqat ro'yxa
 | 2026-12-19 | [son-yozuv](https://github.com/Mr-Ali-web/son-yozuv) | Sonlarni o'zbekcha so'zlarga o'girish va orqaga: CLI, kutubxona va brauzer sahifasi |
 | 2026-12-21 | [b64-kod](https://github.com/Mr-Ali-web/b64-kod) | Matnni Base64 ga kodlash va kodni ochish: CLI, kutubxona va brauzer sahifasi |
 | 2026-12-23 | [matn-hisob](https://github.com/Mr-Ali-web/matn-hisob) | Matn statistikasi: belgilar, so'zlar, gaplar va eng ko'p so'zlar: CLI, kutubxona va brauzer sahifasi |
+| 2026-12-24 | [sana-hisob](https://github.com/Mr-Ali-web/sana-hisob) | Sana kalkulyatori: kunlar farqi, kunga kun qo'shish va yosh hisoblash: CLI, kutubxona va brauzer sahifasi |
