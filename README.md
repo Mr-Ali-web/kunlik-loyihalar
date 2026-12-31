@@ -12,3 +12,4 @@ Har kuni bitta kichik loyiha — **alohida repo** sifatida. Bu repo faqat ro'yxa
 | 2026-12-24 | [sana-hisob](https://github.com/Mr-Ali-web/sana-hisob) | Sana kalkulyatori: kunlar farqi, kunga kun qo'shish va yosh hisoblash: CLI, kutubxona va brauzer sahifasi |
 | 2026-12-25 | [rang-kod](https://github.com/Mr-Ali-web/rang-kod) | Rang kodi aylantirgichi (hex ↔ rgb ↔ hsl) va WCAG kontrast tekshiruvi: CLI, kutubxona va brauzer sahifasi |
 | 2026-12-30 | [rim-raqam](https://github.com/Mr-Ali-web/rim-raqam) | Son va rim raqamlari aylantirgichi (1–3999): CLI, kutubxona va brauzer sahifasi |
+| 2026-12-31 | [birlik-almashtir](https://github.com/Mr-Ali-web/birlik-almashtir) | O'lchov birliklarini aylantirgichi (uzunlik, massa, harorat, vaqt, ma'lumot hajmi): CLI, kutubxona va brauzer sahifasi |
